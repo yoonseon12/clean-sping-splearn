@@ -1,0 +1,10 @@
+spring:
+  application.name: splearn
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+
+  docker:
+    compose:
+      lifecycle-management: start_only # 컨테이너가 떠있지 않으면 시작하지만 종료했다고 같이 종료하지는 않는다.
